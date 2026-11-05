@@ -1,0 +1,22 @@
+{
+  "id": "./",
+  "name": "Bangla Study",
+  "short_name": "Bangla Study",
+  "description": "Study Bengali passages with meanings, Banglish, flashcards and a quick test.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "lang": "en",
+  "background_color": "#ffffff",
+  "theme_color": "#b0122a",
+  "icons": [
+    { "src": "icons/192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icons/512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "icons/maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ],
+  "share_target": {
+    "action": "./",
+    "method": "GET",
+    "params": { "title": "title", "text": "text", "url": "url" }
+  }
+}
